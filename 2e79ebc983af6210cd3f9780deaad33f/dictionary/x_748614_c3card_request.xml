@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element audit="true" db_object_id="b679ebc983af6210cd3f9780deaad359" extends="sn_creatorstudio_task" label="C3Card Request" max_length="40" name="x_748614_c3card_request" type="collection"/>
+</database>

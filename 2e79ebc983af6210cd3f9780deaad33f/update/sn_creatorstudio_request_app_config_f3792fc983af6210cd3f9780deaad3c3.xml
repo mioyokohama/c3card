@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sn_creatorstudio_request_app_config">
+    <sn_creatorstudio_request_app_config action="INSERT_OR_UPDATE">
+        <color>grouped-blue</color>
+        <icon>vacation-outline</icon>
+        <is_deleting>false</is_deleting>
+        <name>C3Card</name>
+        <request_table>x_748614_c3card_request</request_table>
+        <sys_class_name>sn_creatorstudio_request_app_config</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-22 16:03:50</sys_created_on>
+        <sys_id>f3792fc983af6210cd3f9780deaad3c3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>C3Card</sys_name>
+        <sys_package display_value="C3Card" source="x_748614_c3card">2e79ebc983af6210cd3f9780deaad33f</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="C3Card">2e79ebc983af6210cd3f9780deaad33f</sys_scope>
+        <sys_update_name>sn_creatorstudio_request_app_config_f3792fc983af6210cd3f9780deaad3c3</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-22 16:03:50</sys_updated_on>
+    </sn_creatorstudio_request_app_config>
+</record_update>

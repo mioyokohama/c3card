@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="" label="C3Card Request" language="en" table="x_748614_c3card_request">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element/>
+            <help/>
+            <hint/>
+            <label>C3Card Request</label>
+            <language>en</language>
+            <name>x_748614_c3card_request</name>
+            <plural>C3Card Requests</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-08-22 16:03:46</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>C3Card Request</sys_name>
+            <sys_package display_value="C3Card" source="x_748614_c3card">2e79ebc983af6210cd3f9780deaad33f</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="C3Card">2e79ebc983af6210cd3f9780deaad33f</sys_scope>
+            <sys_update_name>sys_documentation_x_748614_c3card_request__en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-08-22 16:03:46</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>
